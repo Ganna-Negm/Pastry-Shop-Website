@@ -1,0 +1,494 @@
+body{
+    background-image: url(images/background\ rest.jpg);
+    background-repeat: no-repeat;
+    background-position: center top 60px;
+    background-attachment: scroll;
+    background-size: 100% 500px;
+}
+#h1{
+    transition: transform 0.2s;
+}
+#h1{
+    color: darkcyan;
+    font-size:40px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    transform: translate(400px,350px);
+}
+#h1:hover{
+    animation-name: head;
+    animation-duration: 2s;
+    animation-delay: 1s;
+    animation-iteration-count:infinite;
+    animation-timing-function: linear;
+    animation: head 00.2s;
+}
+@keyframes head{
+    0%{
+        transform: rotate(5deg)
+    }
+    50%{
+        transform:rotate(5deg)
+    }
+
+    
+    100%{
+        transform: rotate(-5deg);
+    }
+}
+strong{
+    color:black;
+}
+a{
+    transform: translate(0,400px);
+    background:orchid;
+    color: black;
+    font-size: 30px;
+}
+a{
+    text-decoration-line: none;
+}
+#cont{
+    display:flex;
+    flex-flow: row;
+    justify-content:space-evenly;
+}
+a:hover{
+    color:blue;
+    text-decoration-line:underline;
+    text-decoration-color: grey;
+    text-decoration-style: solid;
+    text-decoration-thickness:3px;
+}
+.h2{
+    transform: translate(0,500px);
+}
+hr{
+    transform: translate(0,500px);
+}
+.h2{
+    color:black;
+}
+#menu{
+    color:darkmagenta;
+}
+fieldset{
+    background:bisque;
+    width:10%;
+    border:black solid;
+}
+#p{
+    color:brown;
+}
+#order{
+    text-align: center;
+}
+#order:active{
+    color:red;
+}
+#order{
+    color:blue;
+}
+#b1{
+    color:green;
+}
+h4{
+    font-size:20px;
+}
+#b2{
+    color:black;
+}
+#f1{
+    transform: translate(0,550px);
+}
+#div2{
+    display:flex;
+    flex-flow: row;
+    justify-content: space-between;
+}
+#div3{
+    display:flex;
+    flex-flow:row;
+    justify-content: space-between;
+}
+#div4{
+    display:flex;
+    flex-flow:row;
+    justify-content: space-between;
+}
+#div5{
+    display:flex;
+    flex-flow:row;
+    justify-content: space-between;
+}
+#div6{
+    display:flex;
+    flex-flow:row;
+    justify-content: space-between;
+}
+#div7{
+    display:flex;
+    flex-flow:row;
+    justify-content: space-between;
+}
+
+#f2{
+    transform: translate(0,550px);
+}
+#f3{
+    transform: translate(0,550px);
+}
+img[src="images/decoration.jpg"]{
+    width:80%;
+    height:500px;
+}
+img[src="images/decoration.jpg"]{
+    transform: translate(0,500px);
+}
+img[src="images/decoration.jpg"]:hover{
+    filter:brightness(0.5);
+    transition: filter 0.3s ease-in-out; 
+}
+#g{
+    font-size:20px;
+    transform: translate(0,500px);
+    color:black;
+}
+#wel{
+    color:darkcyan;
+}
+img[src="images/decoration.jpg"]{
+    animation-name: img;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    animation-iteration-count:1;
+}
+@keyframes img{
+    0%{
+        transform: translate(0,0);
+    
+    }
+    100%{
+        transform: translate(0,500px);
+    }
+}
+img[src="images/photo1.jpg"]{
+    transform: translate(250px,600px);
+    width:80%;
+    height:500px;
+}
+img[src="images/photo1.jpg"]:hover{
+    filter:brightness(0.5);
+    transition: filter 0.3s ease-in-out;
+}
+img[src="images/photo1.jpg"]{
+    animation-name: cake;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    animation-iteration-count: 1;
+}
+@keyframes cake{
+    0%{
+        transform: translate(0,0);
+    }
+    100%{
+        transform: translate(0,-500px);
+    }
+}
+#f{
+    transform: translate(250px,600px);
+    font-size:20px;
+}
+img[src="images/chiefs.jpg"]{
+    transform: translate(0,700px);
+    width:80%;
+    height:500px;
+}
+img[src="images/chiefs.jpg"]:hover{
+    filter: brightness(0.5);
+    transition: filter 0.3s ease-in-out;
+}
+img[src="images/chiefs.jpg"]{
+    animation-name: chief;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    animation-iteration-count: 1;
+}
+@keyframes chief{
+    0%{
+        transform:translate(0,0);
+    }
+    100%{
+        transform: translate(0,-500px);
+    }
+}
+#z{
+    transform: translate(0,700px);
+    font-size:20px;
+}
+#img1:hover{
+    transform: scale(1.1);
+    filter:blur(2px);
+}
+#HR{
+    transform: translate(0,800px);
+}
+#h4{
+    transform: translate(0,750px);
+}
+#form{
+    transform: translate(0,700px);
+    width:70%;
+}
+#name{
+    transform: translate(0,2px);
+}
+input[type="text"]{
+    width:80%;
+    height:30px;
+}
+[placeholder="Enter your name"]{
+    color:black;
+    font-size:30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#label1{
+    font-size:30px;
+    color:darkcyan;
+    font-weight: bold;
+}
+#text{
+    transform: translate(0,700px);
+    width:70%;
+}
+input[type="email"]{
+    width:80%;
+    height:30px;
+}
+[placeholder="Enter your email"]{
+    color:black;
+    font-size:30px;
+    font-family:'Times New Roman', Times, serif;
+}
+#mess{
+    transform: translate(0,700px);
+}
+#mailrest{
+    color:blue;
+    font-size: 30px;
+}
+#m{
+    color:black;
+    font-size:30px;
+    font-weight: bold;
+}
+#mailrest:active{
+    color:red;
+}
+#work{
+    color:blue;
+    font-size: 30px;
+}
+#h4{
+    transform: translate(0,800px);
+    text-align: center;
+    background:gray;
+}
+#i1{
+    transform: translate(600px,800px);
+    border:grey solid;
+}
+#i2{
+    transform: translate(650px,800px);
+    border:gray solid;
+}
+#i3{
+    transform: translate(700px,800px);
+    border:grey solid;
+}
+#i1:active{
+    border:solid blue;
+}
+#i2:active{
+    border:solid blue;
+}
+#i3:active{
+    border:solid blue;
+}
+#contact{
+    transform:translate(0,720px);
+    
+}
+#images{
+    background:black;
+}
+#z,#g,#f{
+    background:palegoldenrod;
+    width:80%;
+}
+.tap{
+    display:flex;
+    flex-flow: row;
+    justify-content: space-evenly;
+    background:skyblue;
+    width:110%;
+}
+#be{
+    transform: translate(0,15px);
+}
+select{
+    background:skyblue;
+    width:110px;
+    font-size:20px;
+}
+#l1,#para{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+#logo1{
+    transform: translate(190px,-205px);
+}
+#logo2{
+    transform: translate(590px,-209px);
+}
+#logo3{
+    transform: translate(855px,-207px);
+}
+#logo4{
+    transform: translate(1205px,-207px);
+}
+
+#l1:active{
+    color:blue;
+}
+#para:active{
+    color:blue;
+}
+@media (max-width:600px){
+    #div2{
+        flex-direction:column;
+        gap:30px;
+    }
+    #f2{
+        width:90%;
+        gap:10px;
+    }
+    #div3{
+        flex-direction: column;
+        gap:30px;
+    }
+    #div4{
+        flex-direction: column;
+        gap:30px;
+    }
+    #div5{
+        flex-direction: column;
+        gap:30px;
+    }
+    #div6{
+        flex-direction: column;
+        gap:30px;
+    }
+    #div7{
+        flex-direction: column;
+        gap:30px;
+    }
+    #f3{
+        width:90%;
+        gap:10px;
+    }
+    #f1{
+        width:90%;
+        gap:10px;
+    }
+    #h1{
+        font-size:20px;
+        transform: translate(30px,0);
+    }
+    img[src="images/photo1.jpg"]{
+       transform: translate(30px,600px);
+    }
+    #f{
+        transform: translate(30px,600px);
+    }
+    textarea[cols="100"]{
+        width:450px;
+    }
+    #cont{
+        transform: translate(0,50px);
+    }
+    #i1{
+        transform: translate(150px,800px);
+    }
+    #i2{
+        transform: translate(200px,800px);
+    }
+    #i3{
+        transform: translate(250px,800px);
+    }
+    #para{
+       font-size:15px;
+       gap:10px; 
+    }
+
+    
+}
+@media (min-width:601px) and (max-width:992px){
+    #div2{
+        flex-wrap: wrap;
+        gap:30px;
+    }
+    #div3{
+        flex-wrap:wrap;
+        gap:30px;
+    }
+    #div4{
+        flex-wrap:wrap;
+        gap:30px;
+    }
+    #div5{
+        flex-wrap:wrap;
+        gap:30px;
+    }
+    #div6{
+        flex-wrap:wrap;
+        gap:30px;
+    }
+    #div7{
+        flex-wrap:wrap;
+        gap:30px;
+    }
+    #f2{
+        width:33.33%;
+    }
+    #f1{
+        width:33.33%;
+    }
+    #f3{
+        width:33.33%;
+    }
+    #i1{
+        transform: translate(290px,800px);
+    }
+    #i2{
+        transform: translate(350px,800px);
+    }
+    #i3{
+        transform: translate(400px,800px);
+    }
+    
+    #logo1{
+        transform: translate(40px,-205px);
+    }
+    #logo2{
+        transform: translate(450px,-208px);
+    }
+    #logo3{
+        transform: translate(260px,-207px);
+    }
+    #logo4{
+        transform: translate(620px,-207px);
+        
+    }
+}
+
